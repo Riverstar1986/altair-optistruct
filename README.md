@@ -123,3 +123,4 @@ Yes. Call `optistruct.bat` with the input deck as an argument, set the scratch d
 Altair Optistruct and HyperWorks are trademarks of Altair Engineering, Inc. This page is an independent reference for Windows users and is not published by Altair. Solver behavior, menu names, and file formats can differ between release versions, so confirm details against the documentation shipped with your licensed install.
 
 <!-- m:47506d2a4e -->
+
